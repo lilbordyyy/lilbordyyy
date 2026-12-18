@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Richard Baroi
 
-<!--
-**lilbordyyy/lilbordyyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Based in Dhaka. Focused on **Data Science**, workflow automation, and building lightweight tools.
 
-Here are some ideas to get you started:
+#### Focus Areas
+- **Data Science & Python** — data analysis, exploration, and quantitative problem-solving
+- **Automation & Tooling** — PowerShell scripts, local-first workflows, and personal knowledge systems
+- **Systems & Hosting** — Windows optimization and self-hosted game servers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tools & Stack
+`Python` · `PowerShell` · `Git` · `GitHub CLI` · `Obsidian` · `Notion`
+
+#### Projects
+Public automation tools and Data Science projects coming soon.
