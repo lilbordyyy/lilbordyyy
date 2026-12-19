@@ -7,4 +7,5 @@
 `Python` · `PowerShell` · `Git` · `GitHub CLI` · `Obsidian` · `Notion`
 
 ### Projects
-Public Data Science repositories and automation scripts are currently in development.
+- [`windows-obsidian-tools`](https://github.com/lilbordyyy/windows-obsidian-tools) — Lightweight PowerShell tools for Windows Explorer MarkItDown conversion and hourly Obsidian GitHub sync
+- [`data-science-projects`](https://github.com/lilbordyyy/data-science-projects) — Python and Jupyter exploratory data analysis (EDA) mini-projects
