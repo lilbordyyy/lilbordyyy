@@ -7,5 +7,5 @@
 `Python` · `PowerShell` · `Git` · `GitHub CLI` · `Obsidian` · `Notion`
 
 ### Projects
-- [**Obsidian-Tools-for-Windows**](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows) — Lightweight PowerShell tools for Windows Explorer MarkItDown conversion, hourly Obsidian GitHub sync, and zero-token vault health checks.
-- Data Science repositories are currently in development.
+- [**Obsidian-Tools-for-Windows**](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows): PowerShell scripts for MarkItDown right-click conversion, hourly Obsidian GitHub backups, and vault checks.
+- Working on a few Data Science repos next.
