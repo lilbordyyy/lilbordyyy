@@ -10,3 +10,5 @@
 - [**Local-PDF-RAG**](https://github.com/lilbordyyy/Local-PDF-RAG): Local offline PDF Q&A tool with page citations, 2-column OCR fallback, hybrid BM25 + FAISS search, and Ollama hardware presets.
 - [**Obsidian-Tools-for-Windows**](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows): PowerShell scripts for MarkItDown right-click conversion, hourly Obsidian GitHub backups, and vault checks.
 - Working on a few Data Science repos next.
+
+Most projects here are built with Google Antigravity, then reviewed, tested, and verified on real files.
