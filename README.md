@@ -7,5 +7,6 @@
 `Python` · `PowerShell` · `Git` · `GitHub CLI` · `Obsidian` · `Notion`
 
 ### Projects
+- [**local-pdf-rag**](https://github.com/lilbordyyy/local-pdf-rag): Local offline PDF Q&A tool with page citations, 2-column OCR fallback, hybrid BM25 + FAISS search, and Ollama hardware presets.
 - [**Obsidian-Tools-for-Windows**](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows): PowerShell scripts for MarkItDown right-click conversion, hourly Obsidian GitHub backups, and vault checks.
 - Working on a few Data Science repos next.
