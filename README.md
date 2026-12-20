@@ -11,4 +11,4 @@
 - [**Obsidian-Tools-for-Windows**](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows): PowerShell scripts for MarkItDown right-click conversion, hourly Obsidian GitHub backups, and vault checks.
 - Working on a few Data Science repos next.
 
-Most projects here are built with Google Antigravity, then reviewed, tested, and verified on real files.
+Most projects here were built with help from Google Antigravity.
