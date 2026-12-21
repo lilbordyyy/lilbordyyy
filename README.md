@@ -7,6 +7,7 @@
 `Python` · `PowerShell` · `Git` · `GitHub CLI` · `Obsidian` · `Notion`
 
 ### Projects
+- [**ble-watch-timesync**](https://github.com/lilbordyyy/ble-watch-timesync): Offline Android BLE time-sync app (zero `INTERNET` permission) and Python CLI for Kospet Tank T2, Swiss Military DOM 3, and BLE CTS (`0x1805`), with a built-in GATT Inspector.
 - [**Local-PDF-RAG**](https://github.com/lilbordyyy/Local-PDF-RAG): Local offline PDF Q&A chat app with page citations, Markdown table parsing, table-aware OCR, BGE + BM25 + reranker search, and Ollama Vision page reading.
 - [**Obsidian-Tools-for-Windows**](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows): PowerShell scripts for MarkItDown right-click conversion, hourly Obsidian GitHub backups, and vault checks.
 - Working on a few Data Science repos next.
