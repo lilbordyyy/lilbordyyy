@@ -4,7 +4,7 @@
 - **Systems & Infrastructure** — Windows OS tuning, CLI tooling, and self-hosted multiplayer game servers
 
 ### Tools & Stack
-`Python` · `PowerShell` · `Git` · `GitHub CLI` · `Obsidian` · `Notion`
+`Python` · `Kotlin` · `PowerShell` · `HTML & CSS` · `Git` · `GitHub CLI` · `Obsidian` · `Notion`
 
 ### Projects
 - [**BLE-Watch-Time-Sync**](https://github.com/lilbordyyy/BLE-Watch-Time-Sync): Offline Android BLE time-sync app (zero `INTERNET` permission) and Python CLI for Kospet Tank T2, Swiss Military DOM 3, and BLE CTS (`0x1805`), with a built-in GATT Inspector.
