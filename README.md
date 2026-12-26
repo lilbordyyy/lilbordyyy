@@ -1,8 +1,8 @@
 <div align="center">
 
-# lilbordyyy
+<img src="docs/profile-banner.svg" width="860" alt="Offline-first tools and AI systems">
 
-<p><strong>Data Science &amp; AI · Windows &amp; PowerShell Automation · Offline-First Tools</strong></p>
+<p></p>
 
 ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E6EDF3)
 ![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E6EDF3)
@@ -11,8 +11,6 @@
 ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E6EDF3)
 ![Obsidian](https://img.shields.io/badge/Obsidian-161B22?style=flat-square&logo=obsidian&logoColor=E6EDF3)
 ![Notion](https://img.shields.io/badge/Notion-161B22?style=flat-square&logo=notion&logoColor=E6EDF3)
-
-<img src="docs/profile-banner.svg" width="860" alt="lilbordyyy profile banner">
 
 </div>
 
