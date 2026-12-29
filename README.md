@@ -7,6 +7,7 @@
 ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=E6EDF3)
 ![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=E6EDF3)
 ![PowerShell](https://img.shields.io/badge/PowerShell-161B22?style=flat-square&logo=powershell&logoColor=E6EDF3)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=E6EDF3)
 ![HTML & CSS](https://img.shields.io/badge/HTML_%26_CSS-161B22?style=flat-square&logo=html5&logoColor=E6EDF3)
 ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=E6EDF3)
 ![Obsidian](https://img.shields.io/badge/Obsidian-161B22?style=flat-square&logo=obsidian&logoColor=E6EDF3)
@@ -18,10 +19,10 @@
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Local-PDF-RAG** | Offline PDF Q&amp;A chat app with exact page citations, table-aware OCR, hybrid BGE + BM25 + reranker search, and Ollama Vision. | Python · FAISS · Ollama | [Repo](https://github.com/lilbordyyy/Local-PDF-RAG) |
-| **Obsidian-Tools-for-Windows** | No-admin PowerShell toolkit for MarkItDown right-click conversion, hourly GitHub backups, and vault health checks. | PowerShell · Windows | [Repo](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows) |
-| **BLE-Watch-Time-Sync** | Offline Android BLE time-sync app (zero `INTERNET` permission) and Python CLI for Tank T2, DOM 3, and BLE CTS (`0x1805`). | Kotlin · Python · BLE | [Repo](https://github.com/lilbordyyy/BLE-Watch-Time-Sync) |
-| **Finance-HQ** | Dark-mode personal finance system for Notion Free (7 modules, live KPIs, 1 expense chart) with a static GitHub Pages storefront. | HTML/CSS · Notion | [Repo](https://github.com/lilbordyyy/Finance-HQ) · [Live Site](https://lilbordyyy.github.io/Finance-HQ/) |
+| **Local-PDF-RAG** | Ask questions about your PDFs offline, with exact page citations. | Python · FAISS · Ollama | [Repo](https://github.com/lilbordyyy/Local-PDF-RAG) · [Releases](https://github.com/lilbordyyy/Local-PDF-RAG/releases) |
+| **Obsidian-Tools-for-Windows** | Right-click file-to-Markdown, hourly GitHub backups, and vault checks — no admin rights. | PowerShell · Windows | [Repo](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows) · [Releases](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows/releases) |
+| **BLE-Watch-Time-Sync** | Sync smartwatch time over Bluetooth with no vendor apps, accounts, or internet access. | Kotlin · Python · BLE | [Repo](https://github.com/lilbordyyy/BLE-Watch-Time-Sync) · [Releases](https://github.com/lilbordyyy/BLE-Watch-Time-Sync/releases) |
+| **Finance-HQ** | Dark-mode BDT &amp; bKash personal finance tracker for Notion Free, with a live English/Bangla demo. | JavaScript · HTML/CSS · Notion | [Repo](https://github.com/lilbordyyy/Finance-HQ) · [Live Site](https://lilbordyyy.github.io/Finance-HQ/) |
 
 Working on Data Science &amp; AI repos next.
 

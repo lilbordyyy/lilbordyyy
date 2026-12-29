@@ -16,7 +16,7 @@
   <text x="48" y="152" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#8B949E">Data Science &amp; AI  ·  Automation  ·  Systems</text>
 
   <!-- Right stat pill -->
-  <rect x="614" y="96" width="224" height="72" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
-  <text x="636" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#58A6FF">4 public projects</text>
-  <text x="636" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">Python · Kotlin · PowerShell</text>
+  <rect x="592" y="96" width="246" height="72" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="612" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#58A6FF">4 public projects</text>
+  <text x="612" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">Python · Kotlin · PowerShell · JS</text>
 </svg>
