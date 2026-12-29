@@ -19,10 +19,10 @@
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Local-PDF-RAG** | Offline PDF Q&amp;A chat app, CLI, and MCP server with exact page citations, SQLite FTS5 + FAISS hybrid reranking, table-aware OCR, and Ollama Vision. | Python · FAISS · SQLite · Ollama | [Repo](https://github.com/lilbordyyy/Local-PDF-RAG) · [v2.1.0](https://github.com/lilbordyyy/Local-PDF-RAG/releases/tag/v2.1.0) |
-| **Obsidian-Tools-for-Windows** | No-admin PowerShell toolkit and unified CLI (`otw`) for MarkItDown right-click conversion, hourly GitHub sync (rebase/conflict-copy + safety gates), and vault health/repair. | PowerShell · Windows | [Repo](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows) · [v1.0.7](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows/releases/tag/v1.0.7) |
-| **BLE-Watch-Time-Sync** | Offline Android BLE time-sync app (zero `INTERNET` permission, Home Screen widget, Companion presence, CTS server, timezone/drift policy) and Python CLI for Tank T2, DOM 3, and CTS (`0x1805`). | Kotlin · Python · BLE | [Repo](https://github.com/lilbordyyy/BLE-Watch-Time-Sync) · [v1.1.0](https://github.com/lilbordyyy/BLE-Watch-Time-Sync/releases/tag/v1.1.0) |
-| **Finance-HQ** | Dark-mode BDT &amp; bKash personal finance system for Notion Free (7 modules, live KPIs, 1 expense chart) with an English/Bangla static storefront and interactive browser demo. | JavaScript · HTML/CSS · Notion | [Repo](https://github.com/lilbordyyy/Finance-HQ) · [Live Site](https://lilbordyyy.github.io/Finance-HQ/) · [v1.1.0](https://github.com/lilbordyyy/Finance-HQ/releases/tag/v1.1.0) |
+| **Local-PDF-RAG** | Ask questions about your PDFs offline, with exact page citations. | Python · FAISS · Ollama | [Repo](https://github.com/lilbordyyy/Local-PDF-RAG) · [Releases](https://github.com/lilbordyyy/Local-PDF-RAG/releases) |
+| **Obsidian-Tools-for-Windows** | Right-click file-to-Markdown, hourly GitHub backups, and vault checks — no admin rights. | PowerShell · Windows | [Repo](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows) · [Releases](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows/releases) |
+| **BLE-Watch-Time-Sync** | Sync smartwatch time over Bluetooth with no vendor apps, accounts, or internet access. | Kotlin · Python · BLE | [Repo](https://github.com/lilbordyyy/BLE-Watch-Time-Sync) · [Releases](https://github.com/lilbordyyy/BLE-Watch-Time-Sync/releases) |
+| **Finance-HQ** | Dark-mode BDT &amp; bKash personal finance tracker for Notion Free, with a live English/Bangla demo. | JavaScript · HTML/CSS · Notion | [Repo](https://github.com/lilbordyyy/Finance-HQ) · [Live Site](https://lilbordyyy.github.io/Finance-HQ/) |
 
 Working on Data Science &amp; AI repos next.
 
