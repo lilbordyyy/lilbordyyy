@@ -23,8 +23,7 @@
 | **Obsidian-Tools-for-Windows** | Right-click file-to-Markdown, hourly GitHub backups, and vault checks — no admin rights. | PowerShell · Windows | [Repo](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows) · [Releases](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows/releases) |
 | **BLE-Watch-Time-Sync** | Sync smartwatch time over Bluetooth with no vendor apps, accounts, or internet access. | Kotlin · Python · BLE | [Repo](https://github.com/lilbordyyy/BLE-Watch-Time-Sync) · [Releases](https://github.com/lilbordyyy/BLE-Watch-Time-Sync/releases) |
 | **Finance-HQ** | Dark-mode BDT &amp; bKash personal finance tracker for Notion Free, with a live English/Bangla demo. | JavaScript · HTML/CSS · Notion | [Repo](https://github.com/lilbordyyy/Finance-HQ) · [Live Site](https://lilbordyyy.github.io/Finance-HQ/) |
-
-Working on Data Science &amp; AI repos next.
+| **Football-Match-Analytics** | Explore StatsBomb Open Data matches, train xG &amp; xT models, and export dark-mode shot maps offline. | Python · scikit-learn · NumPy | [Repo](https://github.com/lilbordyyy/Football-Match-Analytics) · [Releases](https://github.com/lilbordyyy/Football-Match-Analytics/releases) |
 
 ---
 
