@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Validate README and SVGs
+        run: |
+          python3 - <<'PY'
+          import re
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          assert text.strip(), "README.md is empty"
+
+          # Verify relative src="..." and Markdown link targets exist on disk.
+          refs = re.findall(r'src="([^"]+)"', text) + re.findall(r'\]\(([^)]+)\)', text)
+          missing = []
+          for ref in refs:
+              if ref.startswith(("http://", "https://", "#", "mailto:")):
+                  continue
+              target = ref.split("#", 1)[0]
+              if target and not Path(target).exists():
+                  missing.append(ref)
+          assert not missing, f"Missing relative links in README.md: {missing}"
+
+          svgs = sorted(Path("docs").glob("*.svg"))
+          assert svgs, "No SVG files found in docs/"
+          for svg in svgs:
+              ET.parse(svg)
+          print(f"OK: README.md and {len(svgs)} SVG file(s) validated.")
+          PY
+          ruby -ryaml -e "files = Dir.glob('.github/workflows/*.yml'); abort('No workflow YAML found') if files.empty?; files.each { |f| YAML.load_file(f) }; puts \"OK: #{files.size} workflow YAML file(s) parsed.\""
