@@ -20,15 +20,15 @@
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Football-Match-Analytics** | Explore StatsBomb Open Data matches, train xG &amp; xT models, and export dark-mode shot maps and HTML dossiers offline. | Python · scikit-learn · NumPy | [Repo](https://github.com/lilbordyyy/Football-Match-Analytics) · [Releases](https://github.com/lilbordyyy/Football-Match-Analytics/releases) |
+| **Football-Analytics** | Explore StatsBomb Open Data matches, train xG &amp; xT models, and export dark-mode shot maps and HTML dossiers offline. | Python · scikit-learn · NumPy | [Repo](https://github.com/lilbordyyy/Football-Analytics) · [Releases](https://github.com/lilbordyyy/Football-Analytics/releases) |
 | **Local-PDF-RAG** | Ask questions about your PDFs offline, with exact page citations, OCR, and Ollama Vision. | Python · FAISS · Ollama | [Repo](https://github.com/lilbordyyy/Local-PDF-RAG) · [Releases](https://github.com/lilbordyyy/Local-PDF-RAG/releases) |
 
 ## Tools & Systems
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Obsidian-Tools-for-Windows** | Right-click file-to-Markdown, hourly GitHub backups, and vault health checks — no admin rights. | PowerShell · Windows | [Repo](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows) · [Releases](https://github.com/lilbordyyy/Obsidian-Tools-for-Windows/releases) |
-| **BLE-Watch-Time-Sync** | Sync smartwatch time over Bluetooth with zero INTERNET permission, accounts, or vendor apps. | Kotlin · Python · BLE | [Repo](https://github.com/lilbordyyy/BLE-Watch-Time-Sync) · [Releases](https://github.com/lilbordyyy/BLE-Watch-Time-Sync/releases) |
+| **Obsidian-Toolkit** | Right-click file-to-Markdown, hourly GitHub backups, and vault health checks — no admin rights. | PowerShell · Windows | [Repo](https://github.com/lilbordyyy/Obsidian-Toolkit) · [Releases](https://github.com/lilbordyyy/Obsidian-Toolkit/releases) |
+| **Watch-Time-Sync** | Sync smartwatch time over Bluetooth with zero INTERNET permission, accounts, or vendor apps. | Kotlin · Python · BLE | [Repo](https://github.com/lilbordyyy/Watch-Time-Sync) · [Releases](https://github.com/lilbordyyy/Watch-Time-Sync/releases) |
 | **Finance-HQ** | Dark-mode BDT &amp; bKash personal finance tracker for Notion Free, with a live English/Bangla demo. | JavaScript · HTML/CSS · Notion | [Repo](https://github.com/lilbordyyy/Finance-HQ) · [Live Site](https://lilbordyyy.github.io/Finance-HQ/) |
 
 ---
