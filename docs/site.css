@@ -94,7 +94,7 @@ summary:focus-visible {
   width: 24px;
   height: 24px;
   border-radius: 6px;
-  background: var(--gl-accent-soft);
+  background: var(--gl-bg);
   border: 1px solid var(--gl-border-strong);
   color: var(--gl-accent);
   font-family: var(--gl-font-mono);
