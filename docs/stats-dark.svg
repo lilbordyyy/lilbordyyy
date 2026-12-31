@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="lilbordyyy live GitHub stats">
+  <rect width="880" height="200" rx="14" fill="#0D1117"/>
+  <rect x="20" y="16" width="456" height="168" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.25"/>
+  <text x="44" y="44" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#8B949E">Shipped &amp; top languages</text>
+  <circle cx="86" cy="114" r="42" fill="none" stroke="#21262D" stroke-width="8"/>
+  <circle cx="86" cy="114" r="42" fill="none" stroke="#FFC799" stroke-width="8" stroke-linecap="round" stroke-dasharray="131.9 263.9" transform="rotate(-90 86 114)"/>
+  <text x="86" y="118" text-anchor="middle" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#E6EDF3">30</text>
+  <text x="86" y="134" text-anchor="middle" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" fill="#8B949E">Releases</text>
+  <text x="166" y="68" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#E6EDF3">Python</text>
+  <text x="442" y="68" text-anchor="end" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">45.5%</text>
+  <rect x="166" y="76" width="276" height="8" rx="4" fill="#21262D"/>
+  <rect x="166" y="76" width="125.7" height="8" rx="4" fill="#30D158"/>
+  <text x="166" y="108" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#E6EDF3">PowerShell</text>
+  <text x="442" y="108" text-anchor="end" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">24.1%</text>
+  <rect x="166" y="116" width="276" height="8" rx="4" fill="#21262D"/>
+  <rect x="166" y="116" width="66.5" height="8" rx="4" fill="#F5C451"/>
+  <text x="166" y="148" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#E6EDF3">Kotlin</text>
+  <text x="442" y="148" text-anchor="end" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">17.9%</text>
+  <rect x="166" y="156" width="276" height="8" rx="4" fill="#21262D"/>
+  <rect x="166" y="156" width="49.4" height="8" rx="4" fill="#FF453A"/>
+  <rect x="492" y="16" width="368" height="168" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.25"/>
+  <text x="518" y="44" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#8B949E">GitHub snapshot</text>
+  <line x1="518" y1="58" x2="836" y2="58" stroke="#30363D" stroke-width="1"/>
+  <text x="518" y="92" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#8B949E">Public repos</text>
+  <rect x="764" y="76" width="72" height="24" rx="12" fill="#0D1117" stroke="#409CFF" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="800.0" y="92" text-anchor="middle" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#409CFF">5</text>
+  <text x="518" y="130" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#8B949E">CI &amp; CodeQL</text>
+  <rect x="764" y="114" width="72" height="24" rx="12" fill="#0D1117" stroke="#30D158" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="800.0" y="130" text-anchor="middle" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#30D158">Active</text>
+  <text x="518" y="168" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#8B949E">Updated</text>
+  <rect x="742" y="152" width="94" height="24" rx="12" fill="#0D1117" stroke="#FFC799" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="789.0" y="168" text-anchor="middle" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#FFC799">31-12-2026</text>
+</svg>
