@@ -43,35 +43,34 @@ THEMES = {
 
 def render_hero(theme_name: str, t: dict) -> str:
     tiles = [
-        (516, 102, "Data Science", "xG · xT · StatsBomb", t["red"]),
-        (682, 102, "Local AI", "RAG · ONNX · Ollama", t["gold"]),
-        (516, 166, "Windows Tools", "PowerShell · Inno Setup", t["green"]),
-        (682, 166, "Android BLE", "Kotlin · Offline Sync", t["blue"]),
+        (524, 86, "Data Science", "xG · xT · StatsBomb", t["red"]),
+        (696, 86, "Local AI", "RAG · ONNX · Ollama", t["gold"]),
+        (524, 148, "Windows Tools", "PowerShell · Inno Setup", t["green"]),
+        (696, 148, "Android BLE", "Kotlin · Offline Sync", t["blue"]),
     ]
     tile_svg = []
     for x, y, title, sub, color in tiles:
         tile_svg.append(
-            f'  <rect x="{x}" y="{y}" width="154" height="54" rx="9" fill="{t["pill_bg"]}" stroke="{color}" stroke-opacity="0.60" stroke-width="1.2"/>\n'
-            f'  <text x="{x + 14}" y="{y + 23}" font-family="{FONT_SANS}" font-size="12" font-weight="700" fill="{color}">{escape(title)}</text>\n'
-            f'  <text x="{x + 14}" y="{y + 41}" font-family="{FONT_SANS}" font-size="11" fill="{t["muted"]}">{escape(sub)}</text>'
+            f'  <rect x="{x}" y="{y}" width="160" height="52" rx="9" fill="{t["pill_bg"]}" stroke="{color}" stroke-opacity="0.60" stroke-width="1.2"/>\n'
+            f'  <text x="{x + 14}" y="{y + 22}" font-family="{FONT_SANS}" font-size="12" font-weight="700" fill="{color}">{escape(title)}</text>\n'
+            f'  <text x="{x + 14}" y="{y + 39}" font-family="{FONT_SANS}" font-size="11" fill="{t["muted"]}">{escape(sub)}</text>'
         )
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="lilbordyyy — Offline-first tools and AI systems">\n'
-        f'  <rect width="880" height="240" rx="14" fill="{t["bg"]}"/>\n'
-        f'  <rect x="20" y="18" width="840" height="204" rx="12" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.25"/>\n'
-        f'  <line x1="20" y1="60" x2="860" y2="60" stroke="{t["border"]}" stroke-width="1"/>\n'
-        f'  <circle cx="46" cy="39" r="5" fill="#FF453A"/>\n'
-        f'  <circle cx="64" cy="39" r="5" fill="#F5C451"/>\n'
-        f'  <circle cx="82" cy="39" r="5" fill="#30D158"/>\n'
-        f'  <text x="102" y="43" font-family="{FONT_MONO}" font-size="11.5" fill="{t["muted"]}">github.com/lilbordyyy</text>\n'
-        f'  <rect x="752" y="28" width="84" height="22" rx="11" fill="{t["pill_bg"]}" stroke="{t["accent"]}" stroke-opacity="0.60" stroke-width="1"/>\n'
-        f'  <text x="794" y="43" text-anchor="middle" font-family="{FONT_SANS}" font-size="11" font-weight="600" fill="{t["accent"]}">MIT</text>\n'
-        f'  <text x="44" y="114" font-family="{FONT_SANS}" font-size="30" font-weight="700" fill="{t["text"]}" letter-spacing="-0.6">Offline-first tools.</text>\n'
-        f'  <text x="44" y="144" font-family="{FONT_SANS}" font-size="14.5" fill="{t["muted"]}">Local AI, data science, and automation.</text>\n'
-        f'  <rect x="44" y="168" width="108" height="3" rx="1.5" fill="{t["accent"]}"/>\n'
-        f'  <rect x="160" y="168" width="48" height="3" rx="1.5" fill="{t["text"]}"/>\n'
-        f'  <text x="44" y="196" font-family="{FONT_SANS}" font-size="12" fill="{t["muted"]}">Dhaka · 5 public repos · Zero cloud lock-in</text>\n'
-        f'  <text x="516" y="90" font-family="{FONT_SANS}" font-size="11.5" font-weight="600" fill="{t["muted"]}">Focus</text>\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="lilbordyyy — Offline-first tools and AI systems">\n'
+        f'  <rect width="880" height="220" rx="12" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.25"/>\n'
+        f'  <line x1="0" y1="48" x2="880" y2="48" stroke="{t["border"]}" stroke-width="1"/>\n'
+        f'  <circle cx="28" cy="24" r="5" fill="#FF453A"/>\n'
+        f'  <circle cx="46" cy="24" r="5" fill="#F5C451"/>\n'
+        f'  <circle cx="64" cy="24" r="5" fill="#30D158"/>\n'
+        f'  <text x="84" y="28" font-family="{FONT_MONO}" font-size="11.5" fill="{t["muted"]}">github.com/lilbordyyy</text>\n'
+        f'  <rect x="772" y="13" width="84" height="22" rx="11" fill="{t["pill_bg"]}" stroke="{t["accent"]}" stroke-opacity="0.60" stroke-width="1"/>\n'
+        f'  <text x="814" y="28" text-anchor="middle" font-family="{FONT_SANS}" font-size="11" font-weight="600" fill="{t["accent"]}">MIT</text>\n'
+        f'  <text x="28" y="102" font-family="{FONT_SANS}" font-size="31" font-weight="700" fill="{t["text"]}" letter-spacing="-0.6">Offline-first tools.</text>\n'
+        f'  <text x="28" y="133" font-family="{FONT_SANS}" font-size="14.5" fill="{t["muted"]}">Local AI, data science, and automation.</text>\n'
+        f'  <rect x="28" y="158" width="112" height="3" rx="1.5" fill="{t["accent"]}"/>\n'
+        f'  <rect x="148" y="158" width="52" height="3" rx="1.5" fill="{t["text"]}"/>\n'
+        f'  <text x="28" y="186" font-family="{FONT_SANS}" font-size="12" fill="{t["muted"]}">Dhaka · 5 public repos · Zero cloud lock-in</text>\n'
+        f'  <text x="524" y="76" font-family="{FONT_SANS}" font-size="11.5" font-weight="600" fill="{t["muted"]}">Focus</text>\n'
         + "\n".join(tile_svg)
         + "\n</svg>\n"
     )
