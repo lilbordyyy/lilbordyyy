@@ -7,35 +7,34 @@
   <circle cx="64" cy="42" r="5" fill="#F5C451"/>
   <circle cx="82" cy="42" r="5" fill="#30D158"/>
   <text x="102" y="46" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">github.com/lilbordyyy</text>
-  <rect x="692" y="31" width="144" height="22" rx="11" fill="#0D1117" stroke="#FFC799" stroke-opacity="0.50" stroke-width="1"/>
-  <text x="764" y="46" text-anchor="middle" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#FFC799">DS &amp; AI · Tools</text>
+  <rect x="744" y="31" width="92" height="22" rx="11" fill="#0D1117" stroke="#FFC799" stroke-opacity="0.50" stroke-width="1"/>
+  <text x="790" y="46" text-anchor="middle" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#FFC799">MIT</text>
   <!-- Left editorial block -->
   <text x="44" y="128" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#E6EDF3" letter-spacing="-0.6">Offline-first tools.</text>
-  <text x="44" y="160" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5" fill="#8B949E">Local AI, data science, and practical automation.</text>
+  <text x="44" y="160" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5" fill="#8B949E">Local AI, data science, and automation.</text>
   <rect x="44" y="192" width="108" height="3" rx="1.5" fill="#FFC799"/>
   <rect x="160" y="192" width="48" height="3" rx="1.5" fill="#E6EDF3"/>
-  <text x="44" y="220" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8B949E">Python · Kotlin · PowerShell · JS · MIT</text>
+  <text x="44" y="220" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8B949E">5 public repos · zero cloud lock-in</text>
   <!-- Right 2x2 clean flat status tiles (Red -> Gold -> Green -> Blue) -->
-  <text x="516" y="100" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8B949E" letter-spacing="0.6">SHIPPED REPOS</text>
-  <text x="836" y="100" text-anchor="end" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#FFC799">5 public</text>
+  <text x="516" y="100" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8B949E" letter-spacing="0.6">FEATURED</text>
 
   <!-- Tile 1: Red -->
   <rect x="516" y="112" width="154" height="58" rx="9" fill="#0D1117" stroke="#FF453A" stroke-opacity="0.55" stroke-width="1.2"/>
   <text x="530" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FF453A">Football-Analytics</text>
-  <text x="530" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">xG · xT · Python</text>
+  <text x="530" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">xG · xT</text>
 
   <!-- Tile 2: Gold -->
   <rect x="682" y="112" width="154" height="58" rx="9" fill="#0D1117" stroke="#F5C451" stroke-opacity="0.55" stroke-width="1.2"/>
   <text x="696" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F5C451">Local-PDF-RAG</text>
-  <text x="696" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">FAISS · OCR · Vision</text>
+  <text x="696" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">FAISS · OCR</text>
 
   <!-- Tile 3: Green -->
   <rect x="516" y="180" width="154" height="58" rx="9" fill="#0D1117" stroke="#30D158" stroke-opacity="0.55" stroke-width="1.2"/>
   <text x="530" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#30D158">Obsidian-Toolkit</text>
-  <text x="530" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">PS 5.1/7+ · Windows</text>
+  <text x="530" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">Win · Sync</text>
 
   <!-- Tile 4: Blue -->
   <rect x="682" y="180" width="154" height="58" rx="9" fill="#0D1117" stroke="#409CFF" stroke-opacity="0.55" stroke-width="1.2"/>
   <text x="696" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#409CFF">Watch-Time-Sync</text>
-  <text x="696" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">Kotlin · BLE · Offline</text>
+  <text x="696" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">BLE · Android</text>
 </svg>

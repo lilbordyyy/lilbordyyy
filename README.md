@@ -18,16 +18,6 @@
 
 I build local-first Python tools, Android utilities, and automation scripts that run offline with no accounts or cloud lock-in.
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/bento-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/bento-light.svg">
-  <img src="docs/bento-dark.svg" width="880" alt="Pinned projects bento overview">
-</picture>
-
-</div>
-
 ## Projects
 
 | Project | Purpose | Primary Stack | Links |
