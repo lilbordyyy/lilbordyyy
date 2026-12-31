@@ -21,15 +21,15 @@ Python tools, Android utilities, and Windows scripts built to run locally on you
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/lilbordyyy/Football-Analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-football-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-football-light.svg"><img src="docs/card-football-dark.svg" width="49%" alt="Football-Analytics — Data Science"></picture></a>
-  &nbsp;
-  <a href="https://github.com/lilbordyyy/Local-PDF-RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-pdf-rag-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-pdf-rag-light.svg"><img src="docs/card-pdf-rag-dark.svg" width="49%" alt="Local-PDF-RAG — Local AI"></picture></a>
+  <a href="https://github.com/lilbordyyy/Football-Analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-football-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-football-light.svg"><img src="docs/card-football-dark.svg" width="432" alt="Football-Analytics — Data Science"></picture></a>
+  &#8194;
+  <a href="https://github.com/lilbordyyy/Local-PDF-RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-pdf-rag-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-pdf-rag-light.svg"><img src="docs/card-pdf-rag-dark.svg" width="432" alt="Local-PDF-RAG — Local AI"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/lilbordyyy/Obsidian-Toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-obsidian-light.svg"><img src="docs/card-obsidian-dark.svg" width="49%" alt="Obsidian-Toolkit — Windows Tool"></picture></a>
-  &nbsp;
-  <a href="https://github.com/lilbordyyy/Watch-Time-Sync"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-watch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-watch-light.svg"><img src="docs/card-watch-dark.svg" width="49%" alt="Watch-Time-Sync — Android BLE"></picture></a>
+  <a href="https://github.com/lilbordyyy/Obsidian-Toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-obsidian-light.svg"><img src="docs/card-obsidian-dark.svg" width="432" alt="Obsidian-Toolkit — Windows Tool"></picture></a>
+  &#8194;
+  <a href="https://github.com/lilbordyyy/Watch-Time-Sync"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-watch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-watch-light.svg"><img src="docs/card-watch-dark.svg" width="432" alt="Watch-Time-Sync — Android BLE"></picture></a>
 </p>
 
 <p align="center">

@@ -71,6 +71,7 @@ def api_get(url: str) -> object:
 def fetch_stats() -> dict:
     lang_totals: dict[str, int] = {}
     total_releases = 0
+    total_commits = 0
     for repo in REPOS:
         langs = api_get(f"https://api.github.com/repos/{OWNER}/{repo}/languages")
         if isinstance(langs, dict):
@@ -79,6 +80,11 @@ def fetch_stats() -> dict:
         releases = api_get(f"https://api.github.com/repos/{OWNER}/{repo}/releases?per_page=100")
         if isinstance(releases, list):
             total_releases += len(releases)
+        contribs = api_get(f"https://api.github.com/repos/{OWNER}/{repo}/contributors?per_page=100")
+        if isinstance(contribs, list):
+            for c in contribs:
+                if isinstance(c, dict) and c.get("login", "").lower() == OWNER.lower():
+                    total_commits += int(c.get("contributions", 0))
 
     total_bytes = sum(lang_totals.values()) or 1
     top3 = sorted(lang_totals.items(), key=lambda kv: kv[1], reverse=True)[:3]
@@ -89,24 +95,24 @@ def fetch_stats() -> dict:
     return {
         "public_repos": len(REPOS),
         "total_releases": total_releases,
+        "total_commits": total_commits,
         "top_langs": top_langs,
         "updated": updated,
     }
 
 
 def render_stats_svg(t: dict, stats: dict) -> str:
-    r = 42
-    cx, cy = 86, 114
+    r = 44
+    cx, cy = 76, 114
     circ = 2 * math.pi * r
-    # Clean visual arc (capped smoothly so it always looks balanced)
     ratio = min(1.0, max(0.18, stats["total_releases"] / 60.0))
     dash = circ * ratio
 
     bar_colors = [t["green"], t["gold"], t["red"]]
     bars_svg = []
-    y_positions = [76, 116, 156]
-    bar_x = 166
-    bar_w = 276
+    y_positions = [76, 118, 160]
+    bar_x = 158
+    bar_w = 290
     for i, (lang, pct) in enumerate(stats["top_langs"]):
         y = y_positions[i]
         color = bar_colors[i % len(bar_colors)]
@@ -119,37 +125,37 @@ def render_stats_svg(t: dict, stats: dict) -> str:
         )
 
     rows = [
+        ("Commits", str(stats["total_commits"]), t["gold"]),
         ("Public repos", str(stats["public_repos"]), t["blue"]),
         ("CI & CodeQL", "Active", t["green"]),
         ("Updated", stats["updated"], t["accent"]),
     ]
     rows_svg = []
-    ry = 76
+    ry = 62
     for label, val, color in rows:
-        pw = max(72, int(len(val) * 7.2 + 22))
-        px = 836 - pw
+        pw = max(68, int(len(val) * 7.2 + 22))
+        px = 856 - pw
         rows_svg.append(
-            f'  <text x="518" y="{ry + 16}" font-family="{FONT_SANS}" font-size="12.5" fill="{t["muted"]}">{escape(label)}</text>\n'
+            f'  <text x="514" y="{ry + 16}" font-family="{FONT_SANS}" font-size="12.5" fill="{t["muted"]}">{escape(label)}</text>\n'
             f'  <rect x="{px}" y="{ry}" width="{pw}" height="24" rx="12" fill="{t["pill_bg"]}" stroke="{color}" stroke-opacity="0.65" stroke-width="1"/>\n'
             f'  <text x="{px + pw / 2:.1f}" y="{ry + 16}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="600" fill="{color}">{escape(val)}</text>'
         )
-        ry += 38
+        ry += 32
 
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="lilbordyyy live GitHub stats">\n'
-        f'  <rect width="880" height="200" rx="14" fill="{t["bg"]}"/>\n'
-        # Left panel
-        f'  <rect x="20" y="16" width="456" height="168" rx="12" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.25"/>\n'
-        f'  <text x="44" y="44" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{t["muted"]}">Shipped &amp; top languages</text>\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="lilbordyyy live GitHub stats">\n'
+        # Left panel (flush x=0..474)
+        f'  <rect x="0" y="0" width="474" height="196" rx="12" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.25"/>\n'
+        f'  <text x="24" y="34" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{t["muted"]}">Shipped &amp; top languages</text>\n'
         f'  <circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{t["track"]}" stroke-width="8"/>\n'
         f'  <circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{t["accent"]}" stroke-width="8" stroke-linecap="round" stroke-dasharray="{dash:.1f} {circ:.1f}" transform="rotate(-90 {cx} {cy})"/>\n'
         f'  <text x="{cx}" y="{cy + 4}" text-anchor="middle" font-family="{FONT_SANS}" font-size="22" font-weight="700" fill="{t["text"]}">{stats["total_releases"]}</text>\n'
         f'  <text x="{cx}" y="{cy + 20}" text-anchor="middle" font-family="{FONT_SANS}" font-size="10.5" fill="{t["muted"]}">Releases</text>\n'
         + "\n".join(bars_svg)
-        # Right panel
-        + f'\n  <rect x="492" y="16" width="368" height="168" rx="12" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.25"/>\n'
-        f'  <text x="518" y="44" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{t["muted"]}">GitHub snapshot</text>\n'
-        f'  <line x1="518" y1="58" x2="836" y2="58" stroke="{t["border"]}" stroke-width="1"/>\n'
+        # Right panel (flush x=490..880, 16px gap)
+        + f'\n  <rect x="490" y="0" width="390" height="196" rx="12" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.25"/>\n'
+        f'  <text x="514" y="34" font-family="{FONT_SANS}" font-size="12.5" font-weight="600" fill="{t["muted"]}">GitHub snapshot</text>\n'
+        f'  <line x1="514" y1="48" x2="856" y2="48" stroke="{t["border"]}" stroke-width="1"/>\n'
         + "\n".join(rows_svg)
         + "\n</svg>\n"
     )
