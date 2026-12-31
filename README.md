@@ -39,7 +39,7 @@ I build local-first Python tools, Android utilities, and automation scripts that
 | **Languages** | Python, Kotlin, PowerShell, JavaScript, SQL |
 | **Data & AI** | scikit-learn, NumPy, FastEmbed ONNX, FAISS, SQLite FTS5, Ollama |
 | **Workflow** | uv, pytest, ruff, GitHub Actions, CodeQL, Obsidian, Notion |
-| **Design** | Gridline (`docs/tokens.css`, dual-theme warm paper / charcoal slate SVGs) |
+| **Design** | Gridline (`docs/tokens.css`, warm paper / GitHub Dark with `#FFC799` peach & `#BF9EFF` lavender) |
 
 ---
 
