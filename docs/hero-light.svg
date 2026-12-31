@@ -1,25 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-label="lilbordyyy — Offline-first tools and AI systems">
-  <defs>
-    <linearGradient id="glass-sheen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.46"/>
-      <stop offset="46%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="56%" stop-color="#FFFFFF" stop-opacity="0.00"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
-    </linearGradient>
-    <linearGradient id="glass-rim" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.12"/>
-    </linearGradient>
-  </defs>
   <rect width="880" height="280" rx="14" fill="#F8F7F4"/>
   <rect x="20" y="20" width="840" height="240" rx="12" fill="#FFFFFF" stroke="#DCDAD3" stroke-width="1.25"/>
   <!-- Top chrome bar -->
   <line x1="20" y1="64" x2="860" y2="64" stroke="#DCDAD3" stroke-width="1"/>
-  <circle cx="46" cy="42" r="5" fill="#FF453A"/>
-  <circle cx="64" cy="42" r="5" fill="#F5C451"/>
-  <circle cx="82" cy="42" r="5" fill="#30D158"/>
+  <circle cx="46" cy="42" r="5" fill="#D73A30"/>
+  <circle cx="64" cy="42" r="5" fill="#B88300"/>
+  <circle cx="82" cy="42" r="5" fill="#1E874B"/>
   <text x="102" y="46" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#525860">github.com/lilbordyyy</text>
-  <rect x="692" y="31" width="144" height="22" rx="11" fill="#B85D19" fill-opacity="0.08" stroke="#B85D19" stroke-opacity="0.30" stroke-width="1"/>
+  <rect x="692" y="31" width="144" height="22" rx="11" fill="#F8F7F4" stroke="#B85D19" stroke-opacity="0.45" stroke-width="1"/>
   <text x="764" y="46" text-anchor="middle" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#B85D19">DS &amp; AI · Tools</text>
   <!-- Left editorial block -->
   <text x="44" y="128" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#16181A" letter-spacing="-0.6">Offline-first tools.</text>
@@ -27,31 +15,27 @@
   <rect x="44" y="192" width="108" height="3" rx="1.5" fill="#B85D19"/>
   <rect x="160" y="192" width="48" height="3" rx="1.5" fill="#16181A"/>
   <text x="44" y="220" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#525860">Python · Kotlin · PowerShell · JS · MIT</text>
-  <!-- Right 2x2 Liquid Glass status tiles -->
+  <!-- Right 2x2 clean flat status tiles (Red -> Gold -> Green -> Blue) -->
   <text x="516" y="100" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#525860" letter-spacing="0.6">SHIPPED REPOS</text>
   <text x="836" y="100" text-anchor="end" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#B85D19">5 public</text>
 
   <!-- Tile 1: Red -->
-  <rect x="516" y="112" width="154" height="58" rx="10" fill="#FF453A"/>
-  <rect x="516" y="112" width="154" height="58" rx="10" fill="url(#glass-sheen)" stroke="url(#glass-rim)" stroke-width="1.2"/>
-  <text x="530" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0D1117">Football-Analytics</text>
-  <text x="530" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0D1117" fill-opacity="0.78">xG · xT · Python</text>
+  <rect x="516" y="112" width="154" height="58" rx="9" fill="#F8F7F4" stroke="#D73A30" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="530" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#B52B22">Football-Analytics</text>
+  <text x="530" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#525860">xG · xT · Python</text>
 
   <!-- Tile 2: Gold -->
-  <rect x="682" y="112" width="154" height="58" rx="10" fill="#F5C451"/>
-  <rect x="682" y="112" width="154" height="58" rx="10" fill="url(#glass-sheen)" stroke="url(#glass-rim)" stroke-width="1.2"/>
-  <text x="696" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0D1117">Local-PDF-RAG</text>
-  <text x="696" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0D1117" fill-opacity="0.78">FAISS · OCR · Vision</text>
+  <rect x="682" y="112" width="154" height="58" rx="9" fill="#F8F7F4" stroke="#B88300" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="696" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#8C6200">Local-PDF-RAG</text>
+  <text x="696" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#525860">FAISS · OCR · Vision</text>
 
   <!-- Tile 3: Green -->
-  <rect x="516" y="180" width="154" height="58" rx="10" fill="#30D158"/>
-  <rect x="516" y="180" width="154" height="58" rx="10" fill="url(#glass-sheen)" stroke="url(#glass-rim)" stroke-width="1.2"/>
-  <text x="530" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0D1117">Obsidian-Toolkit</text>
-  <text x="530" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0D1117" fill-opacity="0.78">PS 5.1/7+ · Windows</text>
+  <rect x="516" y="180" width="154" height="58" rx="9" fill="#F8F7F4" stroke="#1E874B" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="530" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#176B3B">Obsidian-Toolkit</text>
+  <text x="530" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#525860">PS 5.1/7+ · Windows</text>
 
   <!-- Tile 4: Blue -->
-  <rect x="682" y="180" width="154" height="58" rx="10" fill="#409CFF"/>
-  <rect x="682" y="180" width="154" height="58" rx="10" fill="url(#glass-sheen)" stroke="url(#glass-rim)" stroke-width="1.2"/>
-  <text x="696" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0D1117">Watch-Time-Sync</text>
-  <text x="696" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0D1117" fill-opacity="0.78">Kotlin · BLE · Offline</text>
+  <rect x="682" y="180" width="154" height="58" rx="9" fill="#F8F7F4" stroke="#0066CC" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="696" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0052A3">Watch-Time-Sync</text>
+  <text x="696" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#525860">Kotlin · BLE · Offline</text>
 </svg>
