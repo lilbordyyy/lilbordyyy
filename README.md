@@ -12,7 +12,7 @@
   <a href="https://github.com/lilbordyyy?tab=repositories"><img src="https://img.shields.io/badge/License-MIT-FF453A?style=flat&amp;labelColor=0D1117" alt="License: MIT"></a>
 </p>
 
-<p><a href="#projects">Projects</a> · <a href="#activity">Activity</a> · <a href="#stack">Stack</a> · <a href="https://lilbordyyy.github.io/Finance-HQ/">Finance HQ</a></p>
+<p><a href="#projects">Projects</a> · <a href="#stack">Stack</a> · <a href="https://lilbordyyy.github.io/Finance-HQ/">Finance HQ</a></p>
 
 </div>
 
@@ -34,16 +34,6 @@ Python tools, Android utilities, and Windows scripts built to run locally on you
 
 <p align="center">
   <a href="https://lilbordyyy.github.io/Finance-HQ/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-finance-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-finance-light.svg"><img src="docs/card-finance-dark.svg" width="880" alt="Finance-HQ — Live Storefront"></picture></a>
-</p>
-
-## Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docs/stats-light.svg">
-    <img src="docs/stats-dark.svg" width="880" alt="lilbordyyy live GitHub stats">
-  </picture>
 </p>
 
 ## Stack
