@@ -20,22 +20,22 @@
   <text x="836" y="100" text-anchor="end" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#FFC799">5 public</text>
 
   <!-- Tile 1: Red -->
-  <rect x="516" y="112" width="154" height="58" rx="9" fill="#FF453A" fill-opacity="0.09" stroke="#FF453A" stroke-opacity="0.42" stroke-width="1"/>
-  <text x="530" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FF453A">Football-Analytics</text>
-  <text x="530" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">xG · xT · Python</text>
+  <rect x="516" y="112" width="154" height="58" rx="9" fill="#FF453A"/>
+  <text x="530" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0D1117">Football-Analytics</text>
+  <text x="530" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0D1117" fill-opacity="0.78">xG · xT · Python</text>
 
   <!-- Tile 2: Gold -->
-  <rect x="682" y="112" width="154" height="58" rx="9" fill="#F5C451" fill-opacity="0.09" stroke="#F5C451" stroke-opacity="0.42" stroke-width="1"/>
-  <text x="696" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F5C451">Local-PDF-RAG</text>
-  <text x="696" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">FAISS · OCR · Vision</text>
+  <rect x="682" y="112" width="154" height="58" rx="9" fill="#F5C451"/>
+  <text x="696" y="136" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0D1117">Local-PDF-RAG</text>
+  <text x="696" y="155" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0D1117" fill-opacity="0.78">FAISS · OCR · Vision</text>
 
   <!-- Tile 3: Green -->
-  <rect x="516" y="180" width="154" height="58" rx="9" fill="#30D158" fill-opacity="0.09" stroke="#30D158" stroke-opacity="0.42" stroke-width="1"/>
-  <text x="530" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#30D158">Obsidian-Toolkit</text>
-  <text x="530" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">PS 5.1/7+ · Windows</text>
+  <rect x="516" y="180" width="154" height="58" rx="9" fill="#30D158"/>
+  <text x="530" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0D1117">Obsidian-Toolkit</text>
+  <text x="530" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0D1117" fill-opacity="0.78">PS 5.1/7+ · Windows</text>
 
   <!-- Tile 4: Blue -->
-  <rect x="682" y="180" width="154" height="58" rx="9" fill="#409CFF" fill-opacity="0.09" stroke="#409CFF" stroke-opacity="0.42" stroke-width="1"/>
-  <text x="696" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#409CFF">Watch-Time-Sync</text>
-  <text x="696" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8B949E">Kotlin · BLE · Offline</text>
+  <rect x="682" y="180" width="154" height="58" rx="9" fill="#409CFF"/>
+  <text x="696" y="204" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0D1117">Watch-Time-Sync</text>
+  <text x="696" y="223" font-family="Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#0D1117" fill-opacity="0.78">Kotlin · BLE · Offline</text>
 </svg>
