@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lilbordyyy — Offline-first tools and AI systems</title>
+  <meta name="description" content="Local Python tools, Android utilities, and automation scripts. Built for speed, privacy, and zero vendor lock-in.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="gl-skip" href="#main">Skip to content</a>
+
+  <header class="gl-header">
+    <div class="gl-container gl-header-inner">
+      <a class="gl-brand" href="#top">
+        <span class="gl-brand-mark" aria-hidden="true">G</span>
+        <span>lilbordyyy</span>
+      </a>
+      <nav class="gl-nav" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#spec">Spec</a>
+        <a href="#quick-start">Quick Start</a>
+        <button class="gl-theme-btn" type="button" id="theme-toggle" aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="gl-band">
+      <div class="gl-container">
+        <span class="gl-eyebrow">Gridline · Profile Hub</span>
+        <h1 class="gl-h1">Offline-first tools and AI systems.</h1>
+        <p class="gl-lead">Local Python tools, Android utilities, and automation scripts. Built for speed, privacy, and zero vendor lock-in.</p>
+        <div class="gl-actions">
+          <a class="gl-btn gl-btn--primary" href="https://github.com/lilbordyyy">View GitHub</a>
+          <a class="gl-btn" href="https://lilbordyyy.github.io/Finance-HQ/">Finance HQ</a>
+        </div>
+        <div class="gl-hero-media">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
+            <source media="(prefers-color-scheme: light)" srcset="hero-light.svg">
+            <img src="hero-dark.svg" width="880" height="280" alt="lilbordyyy — Offline-first tools and AI systems hero preview">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="gl-band gl-band--alt">
+      <div class="gl-container">
+        <span class="gl-eyebrow">Pinned Projects</span>
+        <h2 class="gl-h2">Five public repos, one design system.</h2>
+        <div class="gl-bento">
+        <article class="gl-card gl-card--wide">
+          <span class="gl-card-kicker">AI &amp; Data Science</span>
+          <h3>Football-Analytics</h3>
+          <p>StatsBomb Open Data loader, xG/xT models, shot maps, pass networks, and offline HTML dossiers.</p>
+          <div class="gl-card-links"><a href="https://github.com/lilbordyyy/Football-Analytics">Repo</a> <a href="https://github.com/lilbordyyy/Football-Analytics/releases">Releases</a></div>
+        </article>
+        <article class="gl-card gl-card--wide">
+          <span class="gl-card-kicker">Offline RAG</span>
+          <h3>Local-PDF-RAG</h3>
+          <p>Ask questions about your PDFs locally with exact page citations, OCR, and Ollama Vision.</p>
+          <div class="gl-card-links"><a href="https://github.com/lilbordyyy/Local-PDF-RAG">Repo</a> <a href="https://github.com/lilbordyyy/Local-PDF-RAG/releases">Releases</a></div>
+        </article>
+        <article class="gl-card">
+          <span class="gl-card-kicker">Windows Toolkit</span>
+          <h3>Obsidian-Toolkit</h3>
+          <p>Right-click file-to-Markdown, hourly GitHub backups, and vault health checks with no admin rights.</p>
+          <div class="gl-card-links"><a href="https://github.com/lilbordyyy/Obsidian-Toolkit">Repo</a> <a href="https://github.com/lilbordyyy/Obsidian-Toolkit/releases">Releases</a></div>
+        </article>
+        <article class="gl-card">
+          <span class="gl-card-kicker">BLE &amp; Android</span>
+          <h3>Watch-Time-Sync</h3>
+          <p>Sync smartwatch clocks over Bluetooth with zero INTERNET permission and no vendor apps.</p>
+          <div class="gl-card-links"><a href="https://github.com/lilbordyyy/Watch-Time-Sync">Repo</a> <a href="https://github.com/lilbordyyy/Watch-Time-Sync/releases">Releases</a></div>
+        </article>
+        <article class="gl-card">
+          <span class="gl-card-kicker">Storefront</span>
+          <h3>Finance-HQ</h3>
+          <p>BDT &amp; bKash personal finance system for Notion Free with an interactive EN/BN live demo.</p>
+          <div class="gl-card-links"><a href="https://github.com/lilbordyyy/Finance-HQ">Repo</a> <a href="https://lilbordyyy.github.io/Finance-HQ/">Live Site</a></div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="spec" class="gl-band">
+      <div class="gl-container">
+        <span class="gl-eyebrow">Design Tokens</span>
+        <h2 class="gl-h2">Gridline spatial and color specification.</h2>
+        <div class="gl-table-wrap">
+          <table class="gl-table">
+            <thead>
+              <tr><th>Token</th><th>Light Theme</th><th>Dark Theme</th><th>Role</th></tr>
+            </thead>
+            <tbody>
+            <tr><td><code>--gl-bg</code></td><td><code>#F8F7F4</code></td><td><code>#111315</code></td><td>Primary page canvas</td></tr>
+            <tr><td><code>--gl-surface</code></td><td><code>#FFFFFF</code></td><td><code>#1B1F24</code></td><td>Cards, tables, code panels</td></tr>
+            <tr><td><code>--gl-accent</code></td><td><code>#0E7C5B</code></td><td><code>#34D399</code></td><td>Primary action and status</td></tr>
+            <tr><td><code>--gl-accent-2</code></td><td><code>#0B7285</code></td><td><code>#22D3EE</code></td><td>Secondary metadata and links</td></tr>
+            <tr><td><code>--gl-container</code></td><td><code>1260px</code></td><td><code>1260px</code></td><td>Max content width</td></tr>
+            <tr><td><code>--gl-section-pad-top</code></td><td><code>144px</code> (<code>112px</code> mobile)</td><td><code>144px</code> (<code>112px</code> mobile)</td><td>Vertical breathing room</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="quick-start" class="gl-band gl-band--alt">
+      <div class="gl-container">
+        <span class="gl-eyebrow">Quick Start</span>
+        <h2 class="gl-h2">Use Gridline in a static page.</h2>
+        <p class="gl-lead">Copy tokens.css and site.css into any docs/ folder with zero build step or external CDN.</p>
+        <pre class="gl-code"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;tokens.css&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;site.css&quot;&gt;</code></pre>
+      </div>
+    </section>
+
+    <section id="faq" class="gl-band">
+      <div class="gl-container">
+        <span class="gl-eyebrow">FAQ</span>
+        <h2 class="gl-h2">Common questions.</h2>
+        <div class="gl-faq">
+        <details>
+          <summary>Why Gridline?</summary>
+          <p>It unifies READMEs, SVGs, and GitHub Pages under one dual-theme token set with generous spacing and zero framework bloat.</p>
+        </details>
+        <details>
+          <summary>Do these projects collect telemetry?</summary>
+          <p>No. Every tool here runs locally with zero accounts or cloud dependencies.</p>
+        </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="gl-footer">
+    <div class="gl-container">
+      <div class="gl-footer-grid">
+        <div>
+          <h4>lilbordyyy</h4>
+          <p style="margin:0;color:var(--gl-text-muted);font-size:14px;max-width:34ch;">Student engineer building offline-first tools, AI workflows, and clean static sites.</p>
+        </div>
+        <div>
+          <h4>AI &amp; Data</h4>
+          <ul>
+            <li><a href="https://github.com/lilbordyyy/Football-Analytics">Football-Analytics</a></li>
+            <li><a href="https://github.com/lilbordyyy/Local-PDF-RAG">Local-PDF-RAG</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Systems</h4>
+          <ul>
+            <li><a href="https://github.com/lilbordyyy/Obsidian-Toolkit">Obsidian-Toolkit</a></li>
+            <li><a href="https://github.com/lilbordyyy/Watch-Time-Sync">Watch-Time-Sync</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Web</h4>
+          <ul>
+            <li><a href="https://lilbordyyy.github.io/Finance-HQ/">Finance-HQ</a></li>
+            <li><a href="https://github.com/lilbordyyy">GitHub Profile</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gl-footer-meta">
+        <span>Built by <a href="https://github.com/lilbordyyy">lilbordyyy</a> · Gridline Design System</span>
+        <span>Built and tested with help from Google Antigravity.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("theme-toggle");
+      var saved = localStorage.getItem("gl-theme");
+      if (saved === "light" || saved === "dark") {
+        root.setAttribute("data-theme", saved);
+      }
+      function label() {
+        var active = root.getAttribute("data-theme");
+        if (!active) {
+          active = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        btn.textContent = active === "dark" ? "Light" : "Dark";
+      }
+      label();
+      btn.addEventListener("click", function () {
+        var current = root.getAttribute("data-theme");
+        if (!current) {
+          current = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        var next = current === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        localStorage.setItem("gl-theme", next);
+        label();
+      });
+    })();
+  </script>
+</body>
+</html>
