@@ -8,7 +8,7 @@
 
 <p>
   <a href="#projects"><img src="https://img.shields.io/badge/focus-DS%20%26%20AI-FFC799?style=flat&amp;labelColor=0D1117" alt="Focus: DS &amp; AI"></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/repos-5%20public-BF9EFF?style=flat&amp;labelColor=0D1117" alt="5 public repos"></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/repos-5%20public-E6EDF3?style=flat&amp;labelColor=0D1117" alt="5 public repos"></a>
   <a href="https://github.com/lilbordyyy?tab=repositories"><img src="https://img.shields.io/badge/license-MIT-30363D?style=flat&amp;labelColor=0D1117" alt="License: MIT"></a>
 </p>
 
@@ -45,7 +45,7 @@ I build local-first Python tools, Android utilities, and automation scripts that
 | **Languages** | Python, Kotlin, PowerShell, JavaScript, SQL |
 | **Data & AI** | scikit-learn, NumPy, FastEmbed ONNX, FAISS, SQLite FTS5, Ollama |
 | **Workflow** | uv, pytest, ruff, GitHub Actions, CodeQL, Obsidian, Notion |
-| **Design** | Gridline (`docs/tokens.css`, warm paper / GitHub Dark with `#FFC799` peach & `#BF9EFF` lavender) |
+| **Design** | Gridline (`docs/tokens.css`, warm paper / GitHub Dark with `#FFC799` peach & `#E6EDF3` white) |
 
 ---
 
