@@ -12,7 +12,7 @@
   <a href="https://github.com/lilbordyyy?tab=repositories"><img src="https://img.shields.io/badge/License-MIT-FF453A?style=flat&amp;labelColor=0D1117" alt="License: MIT"></a>
 </p>
 
-<p><a href="#projects">Projects</a> · <a href="#stack">Stack</a> · <a href="https://lilbordyyy.github.io/Finance-HQ/">Finance HQ</a></p>
+<p><a href="#projects">Projects</a> · <a href="#activity">Activity</a> · <a href="#stack">Stack</a> · <a href="https://lilbordyyy.github.io/Finance-HQ/">Finance HQ</a></p>
 
 </div>
 
@@ -20,13 +20,31 @@ Python tools, Android utilities, and Windows scripts built to run locally on you
 
 ## Projects
 
-| Project | What it does | Latest |
-| :--- | :--- | :--- |
-| [**Football-Analytics**](https://github.com/lilbordyyy/Football-Analytics)<br><sub>Python · scikit-learn · NumPy</sub> | Explore StatsBomb Open Data, train xG &amp; xT models, and export shot maps and HTML dossiers. | [![Release](https://img.shields.io/github/v/release/lilbordyyy/Football-Analytics?style=flat&label=&color=F5C451&labelColor=0D1117)](https://github.com/lilbordyyy/Football-Analytics/releases) |
-| [**Local-PDF-RAG**](https://github.com/lilbordyyy/Local-PDF-RAG)<br><sub>Python · FAISS · SQLite FTS5</sub> | Ask questions about local PDFs with exact page citations, OCR, and Ollama Vision. | [![Release](https://img.shields.io/github/v/release/lilbordyyy/Local-PDF-RAG?style=flat&label=&color=F5C451&labelColor=0D1117)](https://github.com/lilbordyyy/Local-PDF-RAG/releases) |
-| [**Obsidian-Toolkit**](https://github.com/lilbordyyy/Obsidian-Toolkit)<br><sub>PowerShell · Windows</sub> | Right-click file-to-Markdown, hourly GitHub backups, and vault health checks with no admin rights. | [![Release](https://img.shields.io/github/v/release/lilbordyyy/Obsidian-Toolkit?style=flat&label=&color=F5C451&labelColor=0D1117)](https://github.com/lilbordyyy/Obsidian-Toolkit/releases) |
-| [**Watch-Time-Sync**](https://github.com/lilbordyyy/Watch-Time-Sync)<br><sub>Kotlin · Python · BLE</sub> | Sync smartwatch clocks over Bluetooth with zero `INTERNET` permission or vendor apps. | [![Release](https://img.shields.io/github/v/release/lilbordyyy/Watch-Time-Sync?style=flat&label=&color=F5C451&labelColor=0D1117)](https://github.com/lilbordyyy/Watch-Time-Sync/releases) |
-| [**Finance-HQ**](https://github.com/lilbordyyy/Finance-HQ)<br><sub>HTML/CSS · JavaScript · Notion</sub> | Dark-mode BDT &amp; bKash personal finance system for Notion Free with an interactive EN/BN demo. | [![Live](https://img.shields.io/badge/Live-30D158?style=flat&labelColor=0D1117)](https://lilbordyyy.github.io/Finance-HQ/) [![Release](https://img.shields.io/github/v/release/lilbordyyy/Finance-HQ?style=flat&label=&color=F5C451&labelColor=0D1117)](https://github.com/lilbordyyy/Finance-HQ/releases) |
+<p align="center">
+  <a href="https://github.com/lilbordyyy/Football-Analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-football-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-football-light.svg"><img src="docs/card-football-dark.svg" width="49%" alt="Football-Analytics — Data Science"></picture></a>
+  &nbsp;
+  <a href="https://github.com/lilbordyyy/Local-PDF-RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-pdf-rag-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-pdf-rag-light.svg"><img src="docs/card-pdf-rag-dark.svg" width="49%" alt="Local-PDF-RAG — Local AI"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/lilbordyyy/Obsidian-Toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-obsidian-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-obsidian-light.svg"><img src="docs/card-obsidian-dark.svg" width="49%" alt="Obsidian-Toolkit — Windows Tool"></picture></a>
+  &nbsp;
+  <a href="https://github.com/lilbordyyy/Watch-Time-Sync"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-watch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-watch-light.svg"><img src="docs/card-watch-dark.svg" width="49%" alt="Watch-Time-Sync — Android BLE"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://lilbordyyy.github.io/Finance-HQ/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/card-finance-dark.svg"><source media="(prefers-color-scheme: light)" srcset="docs/card-finance-light.svg"><img src="docs/card-finance-dark.svg" width="880" alt="Finance-HQ — Live Storefront"></picture></a>
+</p>
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/stats-light.svg">
+    <img src="docs/stats-dark.svg" width="880" alt="lilbordyyy live GitHub stats">
+  </picture>
+</p>
 
 ## Stack
 
