@@ -16,7 +16,13 @@
 
 </div>
 
-Python tools, Android utilities, and Windows scripts built to run locally on your machine with no accounts.
+Python tools, Android utilities, and Windows scripts built to run locally on your machine with no accounts. Prospective 2028 DS & AI student focused on offline-first Python, AI, and Windows tools.
+
+| Signal | Details |
+| :--- | :--- |
+| **Shipping** | `5` public MIT repos · tagged releases · user-scoped installers & live GitHub Pages |
+| **Quality** | Automated GitHub Actions CI · CodeQL advisory checks · offline test suites |
+| **Open Source** | `good first issue` tasks for real code, tests, benchmarks, and hardware fixes |
 
 ## Projects
 
