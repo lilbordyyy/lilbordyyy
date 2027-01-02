@@ -16,7 +16,7 @@
 
 </div>
 
-20-year-old student preparing for DS & AI. I build offline-first Python, Android, and Windows tools to solve my own everyday annoyances: studying PDFs, syncing smartwatches, football stats, Obsidian backups, and BDT finances.
+Student preparing for DS & AI. I build offline-first Python, Android, and Windows tools to solve my own everyday annoyances: studying PDFs, syncing smartwatches, football stats, Obsidian backups, and BDT finances.
 
 ## Projects
 
