@@ -8,7 +8,7 @@
 
 <p>
   <a href="#projects"><img src="https://img.shields.io/badge/Focus-DS%20%26%20AI-F5C451?style=flat&amp;labelColor=0D1117" alt="Focus: DS &amp; AI"></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/Repos-6%20public-409CFF?style=flat&amp;labelColor=0D1117" alt="6 public repos"></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/Repos-8%20public-409CFF?style=flat&amp;labelColor=0D1117" alt="8 public repos"></a>
   <a href="https://github.com/lilbordyyy?tab=repositories"><img src="https://img.shields.io/badge/License-MIT-FF453A?style=flat&amp;labelColor=0D1117" alt="License: MIT"></a>
 </p>
 
