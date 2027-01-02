@@ -1,5 +1,5 @@
 /* Gridline Design System — Tokens (owned by lilbordyyy)
- * Dual-theme warm paper / GitHub Dark slate with warm peach + crisp white accents.
+ * Dual-theme Swiss paper / GitHub Dark slate with Cobalt Swiss accents.
  * Spatial rhythm: 1260px max width, 144px section top pad (112px mobile),
  * 48px headline bottom margin, 20px bento grid gap.
  */
@@ -25,19 +25,19 @@
   --gl-font-mono: "Cascadia Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 
   /* Light theme (default) */
-  --gl-bg: #F8F7F4;
+  --gl-bg: #F7F7F4;
   --gl-bg-alt: #F0EFEA;
   --gl-surface: #FFFFFF;
   --gl-surface-2: #F4F3EE;
-  --gl-border: #DCDAD3;
+  --gl-border: #D4D4CE;
   --gl-border-strong: #B9B6AC;
   --gl-text: #16181A;
   --gl-text-muted: #525860;
-  --gl-accent: #B85D19;
-  --gl-accent-hover: #9A4D14;
+  --gl-accent: #2F52E0;
+  --gl-accent-hover: #223FB5;
   --gl-accent-2: #16181A;
   --gl-on-accent: #FFFFFF;
-  --gl-header-bg: rgba(248, 247, 244, 0.90);
+  --gl-header-bg: rgba(247, 247, 244, 0.90);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -50,8 +50,8 @@
     --gl-border-strong: #484F58;
     --gl-text: #E6EDF3;
     --gl-text-muted: #8B949E;
-    --gl-accent: #FFC799;
-    --gl-accent-hover: #FFD7B3;
+    --gl-accent: #6B8AFF;
+    --gl-accent-hover: #89A2FF;
     --gl-accent-2: #E6EDF3;
     --gl-on-accent: #0D1117;
     --gl-header-bg: rgba(13, 17, 23, 0.90);
@@ -68,8 +68,8 @@
   --gl-border-strong: #484F58;
   --gl-text: #E6EDF3;
   --gl-text-muted: #8B949E;
-  --gl-accent: #FFC799;
-  --gl-accent-hover: #FFD7B3;
+  --gl-accent: #6B8AFF;
+  --gl-accent-hover: #89A2FF;
   --gl-accent-2: #E6EDF3;
   --gl-on-accent: #0D1117;
   --gl-header-bg: rgba(13, 17, 23, 0.90);

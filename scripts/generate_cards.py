@@ -1,4 +1,4 @@
-"""Generate dual-theme Warm Peach SVG hero and clickable project cards for lilbordyyy."""
+"""Generate dual-theme Cobalt Swiss SVG hero and clickable project cards for lilbordyyy."""
 
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -16,7 +16,7 @@ THEMES = {
         "border": "#30363D",
         "text": "#E6EDF3",
         "muted": "#8B949E",
-        "accent": "#FFC799",
+        "accent": "#6B8AFF",
         "red": "#FF453A",
         "gold": "#F5C451",
         "green": "#30D158",
@@ -25,18 +25,18 @@ THEMES = {
         "pill_border": "#30363D",
     },
     "light": {
-        "bg": "#F8F7F4",
+        "bg": "#F7F7F4",
         "card": "#FFFFFF",
-        "border": "#DCDAD3",
+        "border": "#D4D4CE",
         "text": "#16181A",
         "muted": "#525860",
-        "accent": "#B85D19",
+        "accent": "#2F52E0",
         "red": "#D93025",
         "gold": "#B07D00",
         "green": "#1E8E3E",
         "blue": "#1A73E8",
-        "pill_bg": "#F8F7F4",
-        "pill_border": "#DCDAD3",
+        "pill_bg": "#F7F7F4",
+        "pill_border": "#D4D4CE",
     },
 }
 

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="146" viewBox="0 0 880 146" role="img" aria-label="Finance-HQ — Live Storefront">
   <rect width="880" height="146" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.25"/>
-  <rect x="24" y="0" width="84" height="3" rx="1.5" fill="#FFC799"/>
-  <circle cx="30" cy="28" r="4" fill="#FFC799"/>
-  <text x="42" y="32" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#FFC799">05 · Live Storefront</text>
+  <rect x="24" y="0" width="84" height="3" rx="1.5" fill="#6B8AFF"/>
+  <circle cx="30" cy="28" r="4" fill="#6B8AFF"/>
+  <text x="42" y="32" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#6B8AFF">05 · Live Storefront</text>
   <text x="24" y="64" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#E6EDF3" letter-spacing="-0.3">Finance-HQ</text>
   <text x="24" y="88" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#8B949E">Dark-mode BDT &amp; bKash personal finance system for Notion Free with an interactive EN/BN demo.</text>
   <rect x="24" y="104" width="74" height="24" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>

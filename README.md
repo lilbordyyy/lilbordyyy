@@ -43,7 +43,7 @@ Student preparing for DS & AI. I build offline-first Python, Android, and Window
 | ![Languages](https://img.shields.io/badge/Languages-FF453A?style=flat&labelColor=0D1117) | `Python` · `Kotlin` · `PowerShell` · `JavaScript` · `SQL` |
 | ![Data & AI](https://img.shields.io/badge/Data%20%26%20AI-F5C451?style=flat&labelColor=0D1117) | `scikit-learn` · `NumPy` · `FastEmbed ONNX` · `FAISS` · `SQLite FTS5` · `Ollama` |
 | ![Workflow](https://img.shields.io/badge/Workflow-30D158?style=flat&labelColor=0D1117) | `uv` · `pytest` · `ruff` · `GitHub Actions` · `CodeQL` · `Obsidian` · `Notion` |
-| ![Design](https://img.shields.io/badge/Design-409CFF?style=flat&labelColor=0D1117) | `Warm Peach` (`#FFC799` / `#B85D19`) · `Google Sans` · `Cascadia Mono` |
+| ![Design](https://img.shields.io/badge/Design-409CFF?style=flat&labelColor=0D1117) | `Cobalt Swiss` (`#2F52E0` / `#6B8AFF`) · `Google Sans` · `Cascadia Mono` |
 
 ---
 

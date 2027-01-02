@@ -13,6 +13,6 @@
   <text x="122.0" y="170" text-anchor="middle" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#8B949E">Python</text>
   <rect x="160" y="154" width="54" height="24" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
   <text x="187.0" y="170" text-anchor="middle" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#8B949E">BLE</text>
-  <rect x="312" y="154" width="96" height="24" rx="12" fill="#0D1117" stroke="#FFC799" stroke-opacity="0.75" stroke-width="1.1"/>
-  <text x="360.0" y="170" text-anchor="middle" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#FFC799">View repo &#x2197;</text>
+  <rect x="312" y="154" width="96" height="24" rx="12" fill="#0D1117" stroke="#6B8AFF" stroke-opacity="0.75" stroke-width="1.1"/>
+  <text x="360.0" y="170" text-anchor="middle" font-family="Google Sans, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#6B8AFF">View repo &#x2197;</text>
 </svg>
