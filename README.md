@@ -8,11 +8,11 @@
 
 <p>
   <a href="#projects"><img src="https://img.shields.io/badge/Focus-DS%20%26%20AI-F5C451?style=flat&amp;labelColor=0D1117" alt="Focus: DS &amp; AI"></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/Repos-5%20public-409CFF?style=flat&amp;labelColor=0D1117" alt="5 public repos"></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/Repos-6%20public-409CFF?style=flat&amp;labelColor=0D1117" alt="6 public repos"></a>
   <a href="https://github.com/lilbordyyy?tab=repositories"><img src="https://img.shields.io/badge/License-MIT-FF453A?style=flat&amp;labelColor=0D1117" alt="License: MIT"></a>
 </p>
 
-<p><a href="#projects">Projects</a> · <a href="#stack">Stack</a> · <a href="https://lilbordyyy.github.io/Finance-HQ/">Finance HQ</a></p>
+<p><a href="#projects">Projects</a> · <a href="#stack">Stack</a> · <a href="https://lilbordyyy.github.io/dev-docs/">Dev Docs</a> · <a href="https://lilbordyyy.github.io/Finance-HQ/">Finance HQ</a></p>
 
 </div>
 
@@ -20,9 +20,9 @@ Python tools, Android utilities, and Windows scripts built to run locally on you
 
 | Signal | Details |
 | :--- | :--- |
-| **Shipping** | `5` public MIT repos · tagged releases · user-scoped installers & live GitHub Pages |
+| **Shipping** | `6` public MIT repos · tagged releases · user-scoped installers & live GitHub Pages |
 | **Quality** | Automated GitHub Actions CI · CodeQL advisory checks · offline test suites |
-| **Open Source** | `good first issue` tasks for real code, tests, benchmarks, and hardware fixes |
+| **Open Source** | `help wanted` tasks for real code, tests, benchmarks, and hardware fixes |
 
 ## Projects
 
