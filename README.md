@@ -16,13 +16,7 @@
 
 </div>
 
-Python tools, Android utilities, and Windows scripts built to run locally on your machine with no accounts. Prospective 2028 DS & AI student focused on offline-first Python, AI, and Windows tools.
-
-| Signal | Details |
-| :--- | :--- |
-| **Shipping** | `6` public MIT repos · tagged releases · user-scoped installers & live GitHub Pages |
-| **Quality** | Automated GitHub Actions CI · CodeQL advisory checks · offline test suites |
-| **Open Source** | `help wanted` tasks for real code, tests, benchmarks, and hardware fixes |
+20-year-old student preparing for DS & AI. I build offline-first Python, Android, and Windows tools to solve my own everyday annoyances: studying PDFs, syncing smartwatches, football stats, Obsidian backups, and BDT finances.
 
 ## Projects
 
@@ -57,6 +51,6 @@ Python tools, Android utilities, and Windows scripts built to run locally on you
 
 Issues, bug reports, and PRs are welcome on any public repo. · [Support via Finance HQ](https://lilbordyyy.github.io/Finance-HQ/)
 
-<sub>Most projects here were built and tested with help from Google Antigravity.</sub>
+<sub>I use AI coding tools like Antigravity and Copilot to build faster, then test and break everything locally until it holds up.</sub>
 
 </div>
